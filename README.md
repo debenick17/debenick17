@@ -42,9 +42,9 @@ I build reliable, scalable, and cloud-native infrastructure for modern applicati
 - GPU Orchestration
 
 ## 🏆 Certifications:
+  - Certified Kubernetes Administrator
   - HashiCorp Certified: Terraform Associate
   - Professional Cloud DevOps Engineer Certification
-  - Certified Kubernetes Administrator (In Progress)
   - AWS Certified Solutions Architect - Professional (In Progress)
 
 ## 📫 Connect With Me
